@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GitHub Trending — 30 Aug 2026</title>
+<style>
+:root{--bg:#0f1419;--panel:#161b22;--ink:#e6edf3;--muted:#8b949e;--line:#30363d;--accent:#58a6ff;--good:#3fb950;--warn:#d29922;--chip:#21262d}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header,main,footer{max-width:1280px;margin:0 auto;padding:24px 20px}
+h1{margin:0 0 8px;font-size:1.7rem}
+.sub{color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 10px;font-size:.85rem;color:var(--muted)}
+.chip b{color:var(--ink)}
+input[type=search]{width:100%;max-width:420px;background:var(--chip);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 12px;margin:0 0 16px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.03em;position:sticky;top:0;background:var(--panel)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.stars{color:var(--good);font-variant-numeric:tabular-nums;white-space:nowrap}
+.lang{color:var(--warn);white-space:nowrap}
+.btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:3px 8px;color:var(--ink);background:var(--chip);font-size:.78rem;margin:0 4px 4px 0}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.note{color:var(--muted);font-size:.88rem}
+footer{color:var(--muted);font-size:.85rem}
+.theme{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 20px;color:var(--muted)}
+.theme b{color:var(--ink)}
+@media (max-width:800px){.hide-sm{display:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>GitHub Trending snapshot</h1>
+<p class="sub">Captured Sunday 30 August 2026 ~11:15 AM BST from <a href="https://github.com/trending">github.com/trending</a> (Today, any language). Static copy so you can review or test later.</p>
+<div class="chips">
+<span class="chip"><b>19</b> repos</span>
+<span class="chip">Biggest gainer <b>archify +3,902</b></span>
+<span class="chip">Highest stars <b>addyosmani/agent-skills ~90.8k</b></span>
+<span class="chip"><a href="https://github.com/jalliance/github-trending-snapshot-2026-08-30">Snapshot repo</a></span>
+<span class="chip"><a href="https://jalliance.github.io/github-trending-dashboard/">Rolling Pages</a></span>
+</div>
+<div class="theme">
+<b>Theme of the day.</b> Agent skills and plugin catalogs still own the board (<code>archify</code>, science skills, Claude plugins, Addy Osmani’s engineering pack, JetBrains’ modern-Go guide, Workweave’s model router). Non-skill spikes: live 3D globe <code>gods-eye-view</code>, Tailscale <code>tailcat</code> v0.2.0, Tsinghua <code>OpenMAIC</code> classroom, and <code>open-seo</code>. <code>googletest</code> and <code>actions/checkout</code> are infrastructure noise.
+</div>
+<input type="search" id="q" placeholder="Filter by name, language, or keyword…" oninput="filt()"/>
+</header>
+<main>
+<table id="t">
+<thead>
+<tr><th>#</th><th>Repository</th><th>Lang</th><th>+Today</th><th>Stars</th><th class="hide-sm">Forks</th><th>What it is / good for</th><th>Try</th></tr>
+</thead>
+<tbody>
+<tr data-k="archify diagrams agent"><td>1</td><td><a href="https://github.com/tt-a1i/archify">tt-a1i/archify</a></td><td class="lang">JavaScript</td><td class="stars">+3,902</td><td>32,580</td><td class="hide-sm">2,052</td><td>Agent skill that compiles architecture / workflow / sequence / data-flow diagrams into self-contained HTML. Good for shareable design docs from a coding agent.</td><td><a class="btn" href="https://github.com/tt-a1i/archify">Repo</a></td></tr>
+<tr data-k="gods-eye-view globe satellite"><td>2</td><td><a href="https://github.com/bilawalsidhu/gods-eye-view">bilawalsidhu/gods-eye-view</a></td><td class="lang">JavaScript</td><td class="stars">+1,855</td><td>13,164</td><td class="hide-sm">2,592</td><td>Browser spy-satellite sim on a photorealistic 3D globe with real public flight, ship and sat feeds. Good for demos, not professional ISR.</td><td><a class="btn" href="https://github.com/bilawalsidhu/gods-eye-view">Repo</a></td></tr>
+<tr data-k="scientific-agent-skills science"><td>3</td><td><a href="https://github.com/K-Dense-AI/scientific-agent-skills">K-Dense-AI/scientific-agent-skills</a></td><td class="lang">Python</td><td class="stars">+1,587</td><td>38,284</td><td class="hide-sm">3,598</td><td>165 science skills + 100+ scientific databases. Turns a coding agent into a lab-adjacent assistant. Verify against primary literature.</td><td><a class="btn" href="https://github.com/K-Dense-AI/scientific-agent-skills">Repo</a></td></tr>
+<tr data-k="tailcat netcat tailscale"><td>4</td><td><a href="https://github.com/tailscale/tailcat">tailscale/tailcat</a></td><td class="lang">Go</td><td class="stars">+789</td><td>3,870</td><td class="hide-sm">120</td><td>Netcat over Tailscale data plane, no control plane or account. v0.2.0 binaries and ghcr image shipped today.</td><td><a class="btn" href="https://github.com/tailscale/tailcat">Repo</a> <a class="btn" href="https://github.com/tailscale/tailcat/releases">Releases</a></td></tr>
+<tr data-k="openmaic classroom education"><td>5</td><td><a href="https://github.com/THU-MAIC/OpenMAIC">THU-MAIC/OpenMAIC</a></td><td class="lang">TypeScript</td><td class="stars">+907</td><td>22,717</td><td class="hide-sm">4,372</td><td>One-click multi-agent interactive classroom: slides, quizzes, simulations, AI teachers. Needs an LLM key.</td><td><a class="btn" href="https://github.com/THU-MAIC/OpenMAIC">Repo</a></td></tr>
+<tr data-k="heretic alignment refusal"><td>6</td><td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td><td class="lang">Python</td><td class="stars">+150</td><td>28,854</td><td class="hide-sm">3,177</td><td>Automatic refusal / safety-alignment reduction for local transformer models. Research tool — not a how-to for harmful use.</td><td><a class="btn" href="https://github.com/p-e-w/heretic">Repo</a></td></tr>
+<tr data-k="htmx html frontend"><td>7</td><td><a href="https://github.com/bigskysoftware/htmx">bigskysoftware/htmx</a></td><td class="lang">JavaScript</td><td class="stars">+32</td><td>49,198</td><td class="hide-sm">1,641</td><td>High-power HTML tools: AJAX / SSE / WebSockets as attributes. Mature staple for server-rendered apps.</td><td><a class="btn" href="https://htmx.org">Docs</a> <a class="btn" href="https://github.com/bigskysoftware/htmx">Repo</a></td></tr>
+<tr data-k="go-modern-guidelines jetbrains"><td>8</td><td><a href="https://github.com/JetBrains/go-modern-guidelines">JetBrains/go-modern-guidelines</a></td><td class="lang">Go</td><td class="stars">+303</td><td>2,942</td><td class="hide-sm">82</td><td>Guidelines so coding agents write modern Go instead of 2015 blog-post Go. Drop into project instructions.</td><td><a class="btn" href="https://github.com/JetBrains/go-modern-guidelines">Repo</a></td></tr>
+<tr data-k="awesome-claude-skills catalog"><td>9</td><td><a href="https://github.com/ComposioHQ/awesome-claude-skills">ComposioHQ/awesome-claude-skills</a></td><td class="lang">Python</td><td class="stars">+73</td><td>74,023</td><td class="hide-sm">8,475</td><td>Curated Claude Skills list. A catalog, not a product. Review each skill before enabling it.</td><td><a class="btn" href="https://github.com/ComposioHQ/awesome-claude-skills">Repo</a></td></tr>
+<tr data-k="openmontage video"><td>10</td><td><a href="https://github.com/calesthio/OpenMontage">calesthio/OpenMontage</a></td><td class="lang">Python</td><td class="stars">+806</td><td>54,321</td><td class="hide-sm">6,734</td><td>Agentic video production system: 12 pipelines, 100+ tools. Good for drafts; still needs a human editor.</td><td><a class="btn" href="https://github.com/calesthio/OpenMontage">Repo</a></td></tr>
+<tr data-k="open-seo semrush ahrefs"><td>11</td><td><a href="https://github.com/every-app/open-seo">every-app/open-seo</a></td><td class="lang">TypeScript</td><td class="stars">+517</td><td>14,814</td><td class="hide-sm">1,776</td><td>Open-source Semrush / Ahrefs alternative plus MCP. BYO DataForSEO key — usage is not free.</td><td><a class="btn" href="https://github.com/every-app/open-seo">Repo</a></td></tr>
+<tr data-k="ods local llm rag"><td>12</td><td><a href="https://github.com/Osmantic/ODS">Osmantic/ODS</a></td><td class="lang">Python</td><td class="stars">+35</td><td>5,115</td><td class="hide-sm">748</td><td>Turn a PC into a private AI server: local LLMs, chat UI, voice, n8n, RAG, ComfyUI. Homelab appliance.</td><td><a class="btn" href="https://github.com/Osmantic/ODS">Repo</a></td></tr>
+<tr data-k="screenshot-to-code html react"><td>13</td><td><a href="https://github.com/abi/screenshot-to-code">abi/screenshot-to-code</a></td><td class="lang">Python</td><td class="stars">+550</td><td>76,183</td><td class="hide-sm">9,276</td><td>Screenshot → HTML / Tailwind / React / Vue. Great bootstrap; clean structure before shipping.</td><td><a class="btn" href="https://github.com/abi/screenshot-to-code">Repo</a></td></tr>
+<tr data-k="claude-plugins-official"><td>14</td><td><a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a></td><td class="lang">Python</td><td class="stars">+358</td><td>35,542</td><td class="hide-sm">3,965</td><td>Official Anthropic-managed Claude Code plugin directory. Start here before random community skills.</td><td><a class="btn" href="https://github.com/anthropics/claude-plugins-official">Repo</a></td></tr>
+<tr data-k="googletest testing"><td>15</td><td><a href="https://github.com/google/googletest">google/googletest</a></td><td class="lang">C++</td><td class="stars">+128</td><td>39,356</td><td class="hide-sm">10,879</td><td>GoogleTest / GoogleMock. Standard C++ xUnit framework. Infrastructure staple, not a new project.</td><td><a class="btn" href="https://google.github.io/googletest/">Docs</a></td></tr>
+<tr data-k="actions checkout ci"><td>16</td><td><a href="https://github.com/actions/checkout">actions/checkout</a></td><td class="lang">TypeScript</td><td class="stars">+5</td><td>8,824</td><td class="hide-sm">2,756</td><td>The Action that checks out your repo in CI. Trending noise — ignore unless debugging workflows.</td><td><a class="btn" href="https://github.com/actions/checkout">Repo</a></td></tr>
+<tr data-k="user-scanner osint"><td>17</td><td><a href="https://github.com/kaifcodec/user-scanner">kaifcodec/user-scanner</a></td><td class="lang">Python</td><td class="stars">+39</td><td>3,806</td><td class="hide-sm">429</td><td>Email / username OSINT across 465+ public vectors. Authorized research and your own footprint only.</td><td><a class="btn" href="https://github.com/kaifcodec/user-scanner">Repo</a></td></tr>
+<tr data-k="addyosmani agent-skills"><td>18</td><td><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a></td><td class="lang">JavaScript</td><td class="stars">+196</td><td>90,837</td><td class="hide-sm">9,714</td><td>Production-grade engineering skills for coding agents. Highest total stars on today’s board.</td><td><a class="btn" href="https://github.com/addyosmani/agent-skills">Repo</a></td></tr>
+<tr data-k="workweave router llm cost"><td>19</td><td><a href="https://github.com/workweave/router">workweave/router</a></td><td class="lang">Go</td><td class="stars">+284</td><td>2,945</td><td class="hide-sm">83</td><td>Drop-in model router for agentic clients. Claims <50ms routing and 40–70% cost cut. Verify on your mix.</td><td><a class="btn" href="https://github.com/workweave/router">Repo</a></td></tr>
+</tbody>
+</table>
+<p class="note">Trending is a popularity signal, not a quality ranking. Star counts are from github.com/trending at capture time. Full write-ups: <a href="https://github.com/jalliance/github-trending-snapshot-2026-08-30">snapshot README</a>.</p>
+</main>
+<footer>Generated from github.com/trending on 2026-08-30. Rolling Pages copy: <a href="https://jalliance.github.io/github-trending-dashboard/">jalliance.github.io/github-trending-dashboard</a>.</footer>
+<script>
+function filt(){
+  const q=(document.getElementById('q').value||'').toLowerCase();
+  document.querySelectorAll('#t tbody tr').forEach(r=>{
+    r.style.display=!q||r.getAttribute('data-k').includes(q)||r.innerText.toLowerCase().includes(q)?'':'none';
+  });
+}
+</script>
+</body>
+</html>
